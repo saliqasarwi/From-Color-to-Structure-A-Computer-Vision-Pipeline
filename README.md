@@ -17,7 +17,7 @@ The pipeline follows these steps:
 
 ## 📂 Project Structure
 - `data/img.jpg` → Input image  
-- `notebook.ipynb` → Main assignment notebook  
+- `From Code to Structure.ipynb` → Main assignment notebook  
 
 ## 🎯 Key Idea
 The goal is to simplify an image by removing unnecessary details and keeping only structural information such as edges and object boundaries.
